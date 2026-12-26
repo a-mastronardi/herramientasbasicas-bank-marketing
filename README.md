@@ -2,7 +2,7 @@
 
 **Autora:** Alfonsina Mastronardi  
 **Curso:** Herramientas básicas para el Análisis de Datos, Centro de e-Learning UTN-BA  
-**Cohorte:** noviembre de 2026
+**Cohorte:** noviembre de 2026, comisión 18637
 
 ## Descripción general
 
@@ -23,7 +23,7 @@ Conocer el perfil de los suscriptores a plazos fijos, comprender qué estrategia
 ## Pasos realizados
 
 1. **Carga y diagnóstico.** Se revisaron tipos de datos, valores nulos, duplicados y categorías `unknown`.
-2. **Limpieza.** Se eliminaron 12 registros duplicados (quedaron 41.176) y se agregó una columna `id` para identificar cada contacto. Los valores `unknown` estaban presentes en 6 variables categóricas y su eliminación habría reducido el dataset en un 26%, por lo que se conservaron como categoría explícita. Los valores extremos de edad (17 a 98 años) se consideraron plausibles y se conservaron.
+2. **Limpieza.** Se eliminaron 12 registros duplicados (quedaron 41.176) y se agregó una columna `id_contacto` para identificar cada contacto. Los valores `unknown` estaban presentes en 6 variables categóricas y su eliminación habría reducido el dataset en un 26%, por lo que se conservaron como categoría explícita. Los valores extremos de edad (17 a 98 años) se consideraron plausibles y se conservaron.
 3. **Análisis exploratorio.** Se describieron las variables y su relación con la suscripción mediante gráficos.
 4. **Dashboard.** Se sintetizaron los resultados en Power BI.
 
@@ -33,8 +33,9 @@ El desarrollo completo se encuentra en el [notebook](notebooks/analisis_bank_mar
 
 - El 11,3% de los contactos terminó en suscripción.
 - La tasa alcanzó el 65,1% entre quienes habían aceptado una campaña previa.
-- La tasa descendió del 13,0% con un único llamado al 5,5% con seis o más.
+- La tasa descendió del 13,0% con un único llamado al 3,6% con diez o más.
 - Estudiantes (31,4%) y jubilados (25,3%) presentaron las tasas más altas.
+- El Euribor a 3 meses fue menor entre quienes suscribieron (mediana de 1,27% frente a 4,86%).
 
 ## Dashboard
 
